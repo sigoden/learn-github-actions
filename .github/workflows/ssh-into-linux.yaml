@@ -18,3 +18,5 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - name: Setup tmate session
         uses: mxschmitt/action-tmate@v3
+        with:
+          detached: true
